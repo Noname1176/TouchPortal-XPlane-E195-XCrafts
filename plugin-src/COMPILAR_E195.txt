@@ -1,0 +1,31 @@
+Plugin-TP-UDP-Xplane-E195-X-Crafts (clon del plugin devleaks v2.7, licencia MIT)
+
+Cambios respecto al clon (2):
+- Id: tp.plugin.xplaneudpe195xcrafts
+- Nombre: Plugin-TP-UDP-Xplane-E195-X-Crafts
+- Carpeta y exe: Plugin-TP-UDP-Xplane-E195-X-Crafts
+- Categoria en TP: "X-Plane UDP E195 X-Crafts"
+- states.json: pagina de prueba \Xplane E195\Prueba E195.tml (IAS, ALT y ALT SEL del autopiloto)
+
+Compilar en Windows (Python 3.10), desde la carpeta donde descomprimas este zip:
+  py -3.10 -m pip install pyinstaller pillow -r requirements.txt
+  py -3.10 src\build.py
+Resultado: un archivo .tpp con el nombre Plugin-TP-UDP-Xplane-E195-X-Crafts_v...tpp
+
+v2.9 (09-dic-2026), desde la v2.7 (sin el deslizador de la v2.8):
+  - Si TP se abre con X-Plane cerrado y se pasa por varias paginas, ya no se acumulan los datarefs de todas
+    (antes, al arrancar X-Plane pedia mas de 80 y unos 30 botones se quedaban sin datos).
+  - Cada 10 s pide los datarefs que falten; cada 30 s vuelve a pedirlos todos a X-Plane y reenvia los states a TP.
+  - Al dejar una pagina pide los datarefs que antes no cupieron.
+  src/states.json = el del paquete v1.6 (09-dic).
+
+v3.0 (10-dic-2026), desde la v2.9:
+  - Volver a la ultima pagina E195 cuando la tablet se reconecta (por ejemplo al volver de Chrome).
+    TP avisa la reconexion con pageChange y previousPageName vacio; el plugin pone el state
+    tp.plugin.xplaneudpe195xcrafts.state.ReturnPage con la ruta de la ultima pagina y el boton E-195 de
+    \Xplane\Xplane.tml tiene un evento por pagina que salta a ella. Si se va al menu a proposito no salta.
+
+v3.1 (10-dic-2026), desde la v3.0:
+  - Si la tablet vuelve a la MISMA pagina E195 (pageChange con previousPageName vacio o igual a la pagina),
+    el plugin tambien dispara ReturnPage con esa pagina. Los botones AUTO PILOT del EFB y de la MCDU tienen
+    un evento que vuelve a poner la direccion web de su pantalla (antes salia en blanco al volver de Chrome).

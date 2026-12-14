@@ -1,0 +1,69 @@
+﻿INSTALLATEUR E-195 X-CRAFTS POUR TOUCH PORTAL  (v1.8, 12-12-2026)
+=================================================================
+
+OBJECTIF
+
+Une façon simple de créer une console tactile pour gérer l'avionique
+du simulateur X-Plane est d'utiliser l'application TOUCHPORTAL.
+
+Cette application relie un PC à une (ou plusieurs) tablettes Android et
+permet de créer des pages personnalisées avec des boutons pour gérer
+l'avion (ici l'E-195 de X-Crafts).
+
+Grâce à ce plugin (dérivé du plugin « Touch Portal X-Plane UDP »,
+version 2.7), on peut gérer la plupart des paramètres de l'avion sans
+utiliser la souris (Autopilot, Speedbrakes, Électrique et Moteurs,
+Lumières, Transpondeur, etc.)
+
+Lisez le Manuel d'installation dans le dossier : Plugin_TP_E_195_XCrafts_v1.8\Manuales
+
+Configuration requise :
+  - X-Plane 12 avec l'E-195 de X-Crafts.
+  - Touch Portal PRO installé sur le PC (ouvert au moins une fois) et sur la tablette.
+  - Connexion Internet seulement si XPPython3 manque (l'installateur le télécharge).
+
+Installation :
+  1. Décompressez tout ce zip (clic droit > Extraire tout).
+  2. Fermez X-Plane et Touch Portal. Touch Portal se ferme complètement par
+     clic droit sur son icône près de l'horloge de Windows > Exit.
+     (S'ils sont ouverts, l'installateur vous prévient et attend.)
+  3. Double-cliquez sur Instalar_E195.bat et suivez ce que dit la fenêtre
+     (elle demande d'abord la langue : il y en a 8).
+
+Ce qu'il installe
+  Dans X-Plane 12 :
+    - XPPython3, si vous ne l'avez pas (Resources\plugins\XPPython3).
+    - Le script PI_TP_E195.py (Resources\plugins\PythonPlugins).
+  Dans Touch Portal (%APPDATA%\TouchPortal) :
+    - Le plugin Plugin-TP-UDP-Xplane-E195-X-Crafts.
+    - Les icônes des pages et le pack d'icônes « Icons E195 ».
+    - Les pages Initial & Lights, Autopilot, Electric & Engines,
+      Flaps Autobrake Speedbrake, MCDU et EFB (dossier « Xplane E195 »).
+    - La page « Menu X-Plane » (dossier « Menu X-Plane »).
+  Avant de changer quoi que ce soit, il garde une copie dans
+  %APPDATA%\TouchPortal\E195_copias_seguridad\<date>.
+
+Ensuite
+  1. Ouvrez Touch Portal. S'il demande si vous faites confiance au plugin, choisissez « Trust Always ».
+  2. Ouvrez X-Plane 12 et chargez l'E-195.
+  3. Sur la tablette, mettez la page « Menu X-Plane » comme page par défaut
+     (default) de Touch Portal et appuyez sur « Embraer E-195 ».
+  4. Si vous mettez à jour depuis une autre version, fermez complètement l'app
+     Touch Portal sur la tablette et rouvrez-la.
+  Les manuels sont dans le dossier « Manuales » : manuel d'utilisation et
+  manuel d'installation en 8 langues (ES, EN, FR, DE, IT, PT-PT, PT-BR, CA).
+
+Désinstaller
+  Double-cliquez sur Desinstalar_E195.bat (X-Plane et Touch Portal fermés).
+  Il retire le script, le plugin, les pages et les icônes de l'E-195. XPPython3
+  seulement si vous le demandez (répondez O = oui). Ce qu'il retire est gardé dans
+  %APPDATA%\TouchPortal\E195_copias_seguridad.
+
+En cas de problème
+  - La fenêtre de l'installateur est enregistrée dans registro_instalacion.txt.
+  - Si le plugin n'apparaît pas dans Touch Portal : Settings > Plug-ins > Import
+    et choisissez archivos\touchportal\Plugin-TP-UDP-Xplane-E195-X-Crafts.tpp
+  - S'il manque les icônes dans l'éditeur : double-cliquez sur
+    archivos\touchportal\Icons E195.tpi
+  - Pour signaler un problème ou proposer une amélioration, utilisez le fichier
+    REPORTAR_PROBLEMAS_REPORT_ISSUES.txt.

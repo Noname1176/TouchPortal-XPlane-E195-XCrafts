@@ -1,0 +1,908 @@
+{
+  "version": 4,
+  "home-page": "\\Xplane E195\\Prueba E195.tml",
+  "comment": "Plugin-TP-UDP-Xplane-E195-X-Crafts. v49, 25-nov-2026: + E195 IP1..IP4 en todas las páginas (mismo state compartido) = IP del PC (TP/E195/ip1..4 del script PI_TP_E195.py v2.3), para que el botón MCDU cargue http://IP:8195/ en el WebView. v48, 24-nov-2026: E195 Apu Status = 3 mientras el APU se enfría (selector en OFF y N1 >= 1): luz APU START a trazos ámbar. v47, 24-nov-2026: quitada la página Radio & Transponder E-195 (todo se hace en el CDU web). v46, 21-nov-2026: E195 Pitch Trim Value, Pitch Trim Dir y TO Config Result pasan de Initial a Autopilot (Noname1176 movió los botones PITCH y T.O. CONFIG). v45, 14-nov-2026: E195 Crs lee nav1_obs_deg_mag_pilot (hsi_obs se quedaba en 0). v44, 14-nov-2026: + E195 Crs en Autopilot. v43, 14-nov-2026: RA_BARO_Mins es 0 RA, 1 BARO (estaba al revés): E195 Mins Ra = not, E195 Mins Value invertido. v42, 14-nov-2026: + E195 Mins Ra (1 si RA) y E195 Mins Value (mínimos RA o BARO) en Autopilot. v41, 14-nov-2026: + E195 Gpu Pos (GPU_sw*2 + conectada: 0 OFF, 1 AVAIL, 2 ON sin GPU, 3 ON con GPU; botón único GPU en Electric). v40, 13-nov-2026: + E195 Cdu1 Rocker (TP/E195/cdu1_rocker del script PI_TP_E195_cdu.py: 0 reposo, 1 BRT, 2 DIM; MCDU). v39, 12-nov-2026: página FMC E-195 -> MCDU E-195. v38, 12-nov-2026: página Inicial & Lights E-195 -> Initial & Lights E-195. v37, 12-nov-2026: página FMS E-195 renombrada a FMC E-195 (la 15x8). v36, 11-nov-2026: + página FMS E-195 (Master). v35, 11-nov-2026: páginas renombradas: Radio E-195 -> Radio & Transponder E-195 (+ Xpdr Code/Stby On/Tara On/Ident Active (Radio)); Speedbrakes & Transponder E-195 -> Flaps Autobrake Speedbrake E-195 (sin COM, XPDR ni Cdu1 Radio Page). v34, 10-nov-2026: + página Radio E-195 (prueba; COM/NAV/ADF con el teclado del CDU, Master, página del CDU). v32, 10-nov-2026: + E195 Alt Meters (show_altitude_meters) y E195 Spd Fms (speed_knob_fms_man; 0 MAN, 1 FMS) en Autopilot. v31, 10-nov-2026: E195 Pitch Trim Up -> E195 Pitch Trim Dir (0 se ve 0.0, 1 UP = deflexión negativa, 2 DN). v30, 10-nov-2026: + E195 Pitch Trim Value / Up (stabilizer_deflection_degrees; Inicial). v29, 10-nov-2026: E195 Gear Handle Down pasa a Inicial (palanca GEAR animada) y se quita la página de prueba. v28, 10-nov-2026: + página Prueba GEAR animado (E195 Gear Handle Down = gear_handle_down). v27, 9-nov-2026: + E195 Apu Knob (XCrafts/ERJ/APU_switch: 0 OFF, 1 ON, 2 START; Electric). v26, 9-nov-2026: E195 Gpu Connected = XCrafts/other/GPU not. v25, 6-nov-2026: + E195 Autobrake Pos (Speedbrakes & Transponder). v24, 6-nov-2026: + E195 Cdu1 Radio Page (Speedbrakes & Transponder). v23, 5-nov-2026: corregido dataref-rounding de E195 Flaps Pos (3) y E195 Speedbrake Pos (2). v22, 5-nov-2026: + página Speedbrakes & Transponder E-195 (17 states: master W/C, flaps, aerofrenos, autofreno, COM1/COM2, transpondedor). v21, 5-nov-2026: + E195 Master Warning Active (AP Page) y E195 Master Caution Active (AP Page) en la página Autopilot (iconos de los botones CLEAR MASTER, como en Electric). v19, 4-nov-2026: + página Electric & Engines E-195 (45 states: baterías, IDG, APU GEN, GPU, bus ties, TRU, combustible, hidráulico, bleed, packs, antihielo, APU y motores). Lecturas por confirmar con el script de captura: IDG, GPU conectada, XBLEED, APU On/Status, bleed, antihielo, Starter Knob. Pagina de prueba + Autopilot E-195 + Inicial & Lights E-195 (v18, 3-nov-2026: E195 TO Config Result lee TP/E195/to_config_result, dato del script XPPython3 PI_TP_E195_toconfig.py (0 nada/probando, 1 OK, 2 NO OK; vale para el botón de la cabina y el de TP); quitado E195 TO Config Alert de la v17. v17: el script mira XCrafts/ERJ/alerts_message_00..15 (con config MAL se activan 02 y 06 2-3 s; con OK no cambia nada); TO_config_checklist_stat no es el resultado. v15, 3-nov-2026: Window Left Open lee sim/cockpit2/switches/custom_slider_on[6] (lo indicó Noname1176 con DataRefTool: 7ª posición, 0 cerrada / 1 abierta). v14, 3-nov-2026: + E195 Window Left Open (custom_slider_ratio[6], ventana izquierda, sim/operation/slider_07). v13, 3-nov-2026: corregido \"round\" (necesita precision: \"0 round\") en Emer Lt y Park Brake, y state NAV de luces renombrado a \"E195 Nav Lights On\" porque chocaba con \"E195 NAV On\" del AP. v12, 3-nov-2026: + pagina Inicial & Lights con 22 states de luces, letreros, tren, freno, T/O config, master, pausa y velocidad. v10, 2-nov-2026: + HDG On (heading_status, como el FMA del PFD en el .acf); quitado STD Pressed de prueba. v9, 31-oct-2026: STD Mode lee XCrafts/ERJ/STD_visible porque el E195 no usa barometer_setting_is_std_pilot; + STD Pressed de prueba. v8: + FPA/VVI Status, Bank Mode; + 13 states On 0/1 para colorear botones, incluido TO/GA; + Baro Metric para el botón inHg/hPa).",
+  "pages": [
+    {
+      "name": "\\Xplane E195\\Prueba E195.tml",
+      "states": [
+        {
+          "formula": "{$sim/cockpit2/gauges/indicators/airspeed_kts_pilot$}",
+          "type": "int",
+          "name": "E195 IAS Kts",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/gauges/indicators/altitude_ft_pilot$}",
+          "type": "int",
+          "name": "E195 Altitude Ft",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/autopilot/altitude$}",
+          "type": "int",
+          "name": "E195 AP ALT SEL",
+          "dataref-rounding": 0
+        }
+      ]
+    },
+    {
+      "name": "\\Xplane E195\\Autopilot E-195.tml",
+      "states": [
+        {
+          "formula": "{$XCrafts/ERJ/autopilot/altitude$}",
+          "type": "int",
+          "name": "E195 Alt Dial",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/autopilot/airspeed_dial_kts_mach$}",
+          "type": "int",
+          "name": "E195 Spd Dial Kts",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/autopilot/airspeed_dial_kts_mach$}",
+          "type": "float",
+          "name": "E195 Spd Dial Mach",
+          "dataref-rounding": 2
+        },
+        {
+          "formula": "{$sim/cockpit2/autopilot/airspeed_is_mach$}",
+          "type": "int",
+          "name": "E195 Airspeed Is Mach",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/autopilot/heading_dial_deg_mag_pilot$}",
+          "type": "int",
+          "name": "E195 Hdg Dial",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/autopilot/vertical_velocity$}",
+          "type": "int",
+          "name": "E195 VVI Dial Fpm",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/autopilot/fpa$}",
+          "type": "float",
+          "name": "E195 FPA Angle",
+          "dataref-rounding": 1
+        },
+        {
+          "formula": "{$sim/cockpit2/gauges/actuators/barometer_setting_in_hg_pilot$}",
+          "type": "float",
+          "name": "E195 Baro InHg",
+          "dataref-rounding": 2
+        },
+        {
+          "formula": "{$sim/cockpit2/gauges/actuators/barometer_setting_in_hg_pilot$} 33.8639 *",
+          "type": "int",
+          "name": "E195 Baro Hpa",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/STD_visible$}",
+          "type": "int",
+          "name": "E195 Baro Capt STD Mode",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/autopilot/fpa_status$}",
+          "type": "int",
+          "name": "E195 FPA Status",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/autopilot/vvi_status$}",
+          "type": "int",
+          "name": "E195 VVI Status",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit/autopilot/heading_roll_mode$}",
+          "type": "int",
+          "name": "E195 Bank Mode",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/autopilot/flight_director_mode$} not not",
+          "type": "int",
+          "name": "E195 FD On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/autopilot/servos_on$} not not",
+          "type": "int",
+          "name": "E195 AP On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/yaw_damper_on$} not not",
+          "type": "int",
+          "name": "E195 YD On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/autothrottle_armed$} {$sim/cockpit2/autopilot/autothrottle_on$} + not not",
+          "type": "int",
+          "name": "E195 AT On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/LNAV_armed$} {$XCrafts/ERJ/autopilot/mode_hnav$} 22 eq + {$sim/cockpit2/autopilot/nav_status$} + not not",
+          "type": "int",
+          "name": "E195 NAV On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/autopilot/approach_status$} {$sim/cockpit2/autopilot/glideslope_status$} + not not",
+          "type": "int",
+          "name": "E195 APP On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/VNAV_armed$} {$XCrafts/ERJ/VNAV_stat$} + not not",
+          "type": "int",
+          "name": "E195 VNAV On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/FLCH_stat$} 1 eq",
+          "type": "int",
+          "name": "E195 FLCH On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/ALT_stat$} not not",
+          "type": "int",
+          "name": "E195 ALT On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/autopilot/vvi_status$} not not",
+          "type": "int",
+          "name": "E195 VS On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/autopilot/fpa_status$} not not",
+          "type": "int",
+          "name": "E195 FPA On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit/autopilot/heading_roll_mode$} 3 eq",
+          "type": "int",
+          "name": "E195 BANK On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/TOGA_stat$} not not",
+          "type": "int",
+          "name": "E195 TOGA On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/physics/metric_press$}",
+          "type": "int",
+          "name": "E195 Baro Metric",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/autopilot/heading_status$} not not",
+          "type": "int",
+          "name": "E195 HDG On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/annunciators/master_warning$}",
+          "type": "int",
+          "name": "E195 Master Warning Active (AP Page)",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/annunciators/master_caution$}",
+          "type": "int",
+          "name": "E195 Master Caution Active (AP Page)",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/show_altitude_meters$}",
+          "type": "int",
+          "name": "E195 Alt Meters",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/speed_knob_fms_man$}",
+          "type": "int",
+          "name": "E195 Spd Fms",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/RA_BARO_Mins$} not",
+          "type": "int",
+          "name": "E195 Mins Ra",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/RA_BARO_Mins$} not {$sim/cockpit/misc/radio_altimeter_minimum$} * {$XCrafts/ERJ/RA_BARO_Mins$} {$XCrafts/ERJ/baro_altimeter_minimums$} * +",
+          "type": "int",
+          "name": "E195 Mins Value",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/radios/actuators/nav1_obs_deg_mag_pilot$}",
+          "type": "int",
+          "name": "E195 Crs",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/flightmodel2/controls/stabilizer_deflection_degrees$} abs 1 round",
+          "type": "float.1",
+          "name": "E195 Pitch Trim Value",
+          "dataref-rounding": 2
+        },
+        {
+          "formula": "1 {$sim/flightmodel2/controls/stabilizer_deflection_degrees$} abs 1 round 0 eq - 2 {$sim/flightmodel2/controls/stabilizer_deflection_degrees$} abs {$sim/flightmodel2/controls/stabilizer_deflection_degrees$} - not not - *",
+          "type": "int",
+          "name": "E195 Pitch Trim Dir",
+          "dataref-rounding": 2
+        },
+        {
+          "formula": "{$TP/E195/to_config_result$}",
+          "type": "int",
+          "name": "E195 TO Config Result",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip1$}",
+          "type": "int",
+          "name": "E195 IP1",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip2$}",
+          "type": "int",
+          "name": "E195 IP2",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip3$}",
+          "type": "int",
+          "name": "E195 IP3",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip4$}",
+          "type": "int",
+          "name": "E195 IP4",
+          "dataref-rounding": 0
+        }
+      ]
+    },
+    {
+      "name": "\\Xplane E195\\Initial & Lights E-195.tml",
+      "states": [
+        {
+          "formula": "{$sim/cockpit2/annunciators/master_warning$}",
+          "type": "int",
+          "name": "E195 Master Warning Active (Inicial Page)",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/annunciators/master_caution$}",
+          "type": "int",
+          "name": "E195 Master Caution Active (Inicial Page)",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/time/ground_speed$}",
+          "type": "int",
+          "name": "E195 Simulator Speed",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/time/paused$}",
+          "type": "int",
+          "name": "E195 Sim Paused",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/navigation_lights_on$} not not",
+          "type": "int",
+          "name": "E195 Nav Lights On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/strobe_lights_on$} not not",
+          "type": "int",
+          "name": "E195 Strobe On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/beacon_on$} not not",
+          "type": "int",
+          "name": "E195 Beacon On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/light/logo_switch$} not not",
+          "type": "int",
+          "name": "E195 Logo On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/taxi_light_on$} not not",
+          "type": "int",
+          "name": "E195 Taxi On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/generic_lights_switch[21]$} not not",
+          "type": "int",
+          "name": "E195 Side Taxi On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/light/inspection_switch$} not not",
+          "type": "int",
+          "name": "E195 Insp On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/landing_lights_switch[1]$} not not",
+          "type": "int",
+          "name": "E195 Land Left On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/landing_lights_switch[0]$} not not",
+          "type": "int",
+          "name": "E195 Land Nose On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/landing_lights_switch[2]$} not not",
+          "type": "int",
+          "name": "E195 Land Right On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/light/sterile_switch$} not not",
+          "type": "int",
+          "name": "E195 Sterile On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/no_smoking$} not not",
+          "type": "int",
+          "name": "E195 No Smoking On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/fasten_seat_belts$} not not",
+          "type": "int",
+          "name": "E195 Seatbelts On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/light/emerg_switch$} 0 round",
+          "type": "int",
+          "name": "E195 Emer Lt Position",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit/electrical/cockpit_lights$} not not",
+          "type": "int",
+          "name": "E195 Dome On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/controls/gear_handle_down$} 1000 * {$sim/flightmodel2/gear/deploy_ratio[0]$} {$sim/flightmodel2/gear/deploy_ratio[1]$} + {$sim/flightmodel2/gear/deploy_ratio[2]$} + 100 * +",
+          "type": "int",
+          "name": "E195 Gear Code",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/controls/parking_brake_ratio$} 0 round",
+          "type": "int",
+          "name": "E195 Park Brake",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/custom_slider_on[6]$} not not",
+          "type": "int",
+          "name": "E195 Window Left Open",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/steering_tiller_active$} not not",
+          "type": "int",
+          "name": "E195 Steer Active",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/controls/gear_handle_down$}",
+          "type": "int",
+          "name": "E195 Gear Handle Down",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip1$}",
+          "type": "int",
+          "name": "E195 IP1",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip2$}",
+          "type": "int",
+          "name": "E195 IP2",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip3$}",
+          "type": "int",
+          "name": "E195 IP3",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip4$}",
+          "type": "int",
+          "name": "E195 IP4",
+          "dataref-rounding": 0
+        }
+      ]
+    },
+    {
+      "name": "\\Xplane E195\\Electric & Engines E-195.tml",
+      "states": [
+        {
+          "formula": "{$sim/cockpit2/annunciators/master_warning$}",
+          "type": "int",
+          "name": "E195 Master Warning Active (Elec Page)",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/annunciators/master_caution$}",
+          "type": "int",
+          "name": "E195 Master Caution Active (Elec Page)",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/battery_on[0]$} not not",
+          "type": "int",
+          "name": "E195 Bat 1 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/battery_on[1]$} not not",
+          "type": "int",
+          "name": "E195 Bat 2 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/generator_on[0]$} not not",
+          "type": "int",
+          "name": "E195 Idg 1 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/generator_on[1]$} not not",
+          "type": "int",
+          "name": "E195 Idg 2 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/APU_generator_on$} not not",
+          "type": "int",
+          "name": "E195 Apu Gen On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/electric/GPU_sw$} not not",
+          "type": "int",
+          "name": "E195 Gpu Sw On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/other/GPU$} not",
+          "type": "int",
+          "name": "E195 Gpu Connected",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/electric/GPU_sw$} not not 2 * {$XCrafts/other/GPU$} not +",
+          "type": "int",
+          "name": "E195 Gpu Pos",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/electrical/dc_bus_tie_switch$} not not",
+          "type": "int",
+          "name": "E195 Dc Bus Tie On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/electrical/ac_bus_tie_switch$} 0 round",
+          "type": "int",
+          "name": "E195 Ac Bus Tie Position",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/inverter_on[0]$} not not",
+          "type": "int",
+          "name": "E195 Tru 1 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/electrical/TRU_ESS_switch$} not not",
+          "type": "int",
+          "name": "E195 Tru Ess On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/inverter_on[1]$} not not",
+          "type": "int",
+          "name": "E195 Tru 2 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/battery_voltage_actual_volts[0]$}",
+          "type": "float",
+          "name": "E195 Bat 1 Volts",
+          "dataref-rounding": 1
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/battery_voltage_actual_volts[1]$}",
+          "type": "float",
+          "name": "E195 Bat 2 Volts",
+          "dataref-rounding": 1
+        },
+        {
+          "formula": "{$XCrafts/fuel/ac_pump_left_sw$} 0 round",
+          "type": "int",
+          "name": "E195 Fuel Ac Pump 1 Position",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/fuel_DC_pump_switch$} 0 round",
+          "type": "int",
+          "name": "E195 Fuel Dc Pump Position",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/fuel/ac_pump_right_sw$} 0 round",
+          "type": "int",
+          "name": "E195 Fuel Ac Pump 2 Position",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/fuel/xfeed_sw$} 0 round",
+          "type": "int",
+          "name": "E195 Fuel Xfeed Position",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/Hydraulics1$} not not",
+          "type": "int",
+          "name": "E195 Hyd 1 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/Hydraulics2$} not not",
+          "type": "int",
+          "name": "E195 Hyd 2 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/hydraulic/sys3_elec_pump_a_switch$} not not",
+          "type": "int",
+          "name": "E195 Hyd Sys3 Pump A On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/hydraulic/sys3_elec_pump_b_switch$} not not",
+          "type": "int",
+          "name": "E195 Hyd Sys3 Pump B On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/bleedair/actuators/engine_bleed_sov[0]$} not not",
+          "type": "int",
+          "name": "E195 Bleed 1 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/bleedair/actuators/engine_bleed_sov[1]$} not not",
+          "type": "int",
+          "name": "E195 Bleed 2 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/bleedair/actuators/isol_valve_right$} not not",
+          "type": "int",
+          "name": "E195 Xbleed On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/bleedair/actuators/apu_bleed$} not not",
+          "type": "int",
+          "name": "E195 Apu Bleed On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/bleedair/actuators/pack_left$} not not",
+          "type": "int",
+          "name": "E195 Pack 1 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/bleedair/actuators/pack_right$} not not",
+          "type": "int",
+          "name": "E195 Pack 2 On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/bleedair/recirc_switch$} not not",
+          "type": "int",
+          "name": "E195 Recirc On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/ice/cowling_thermal_anti_ice_per_engine[0]$} not not",
+          "type": "int",
+          "name": "E195 Eng 1 Anti Ice On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/ice/cowling_thermal_anti_ice_per_engine[1]$} not not",
+          "type": "int",
+          "name": "E195 Eng 2 Anti Ice On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/ice/ice_surface_hot_bleed_air_on$} not not",
+          "type": "int",
+          "name": "E195 Wing Anti Ice On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit/switches/anti_ice_window_heat$} not not",
+          "type": "int",
+          "name": "E195 Windshield Heat On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/APU_on$} not not",
+          "type": "int",
+          "name": "E195 Apu On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/APU_switch$}",
+          "type": "int",
+          "name": "E195 Apu Knob",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/APU_on$} not not {$sim/cockpit2/electrical/APU_N1_percent$} 95 / floor not not + {$XCrafts/ERJ/APU_switch$} not {$sim/cockpit2/electrical/APU_N1_percent$} floor not not * not * {$XCrafts/ERJ/APU_switch$} not {$sim/cockpit2/electrical/APU_N1_percent$} floor not not * 3 * +",
+          "type": "int",
+          "name": "E195 Apu Status",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/APU_N1_percent$}",
+          "type": "int",
+          "name": "E195 Apu N1",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/electrical/APU_EGT_c$}",
+          "type": "int",
+          "name": "E195 Apu Egt",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/engine/indicators/N2_percent[0]$} 3 / floor not not {$sim/cockpit2/engine/indicators/N2_percent[0]$} 50 / floor not not +",
+          "type": "int",
+          "name": "E195 Eng 1 Status",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/engine/indicators/N2_percent[0]$}",
+          "type": "int",
+          "name": "E195 Eng 1 N2",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/engine1_starter_knob$} 0 round",
+          "type": "int",
+          "name": "E195 Eng 1 Starter Knob",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/engine/indicators/N2_percent[1]$} 3 / floor not not {$sim/cockpit2/engine/indicators/N2_percent[1]$} 50 / floor not not +",
+          "type": "int",
+          "name": "E195 Eng 2 Status",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/engine/indicators/N2_percent[1]$}",
+          "type": "int",
+          "name": "E195 Eng 2 N2",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$XCrafts/ERJ/engine2_starter_knob$} 0 round",
+          "type": "int",
+          "name": "E195 Eng 2 Starter Knob",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip1$}",
+          "type": "int",
+          "name": "E195 IP1",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip2$}",
+          "type": "int",
+          "name": "E195 IP2",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip3$}",
+          "type": "int",
+          "name": "E195 IP3",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip4$}",
+          "type": "int",
+          "name": "E195 IP4",
+          "dataref-rounding": 0
+        }
+      ]
+    },
+    {
+      "name": "\\Xplane E195\\Flaps Autobrake Speedbrake E-195.tml",
+      "states": [
+        {
+          "formula": "{$sim/cockpit2/annunciators/master_warning$}",
+          "type": "int",
+          "name": "E195 Master Warning Active (SpBrk Page)",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/annunciators/master_caution$}",
+          "type": "int",
+          "name": "E195 Master Caution Active (SpBrk Page)",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/controls/flap_handle_request_ratio$} 6 * 0 round",
+          "type": "int",
+          "name": "E195 Flaps Pos",
+          "dataref-rounding": 3
+        },
+        {
+          "formula": "{$sim/cockpit2/controls/speedbrake_ratio$} {$sim/cockpit2/controls/speedbrake_ratio$} abs + 2 / 4 * 0 round",
+          "type": "int",
+          "name": "E195 Speedbrake Pos",
+          "dataref-rounding": 2
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/auto_brake_level$} 0 eq",
+          "type": "int",
+          "name": "E195 Autobrake Rto On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/auto_brake_level$} 1 eq",
+          "type": "int",
+          "name": "E195 Autobrake Off On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/auto_brake_level$} 3 eq",
+          "type": "int",
+          "name": "E195 Autobrake Lo On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/auto_brake_level$} 4 eq",
+          "type": "int",
+          "name": "E195 Autobrake Med On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/auto_brake_level$} 5 eq",
+          "type": "int",
+          "name": "E195 Autobrake Hi On",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/switches/auto_brake_level$} {$sim/cockpit2/switches/auto_brake_level$} 3 / floor -",
+          "type": "int",
+          "name": "E195 Autobrake Pos",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip1$}",
+          "type": "int",
+          "name": "E195 IP1",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip2$}",
+          "type": "int",
+          "name": "E195 IP2",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip3$}",
+          "type": "int",
+          "name": "E195 IP3",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip4$}",
+          "type": "int",
+          "name": "E195 IP4",
+          "dataref-rounding": 0
+        }
+      ]
+    },
+    {
+      "name": "\\Xplane E195\\MCDU E-195.tml",
+      "states": [
+        {
+          "formula": "{$sim/cockpit2/annunciators/master_warning$}",
+          "type": "int",
+          "name": "E195 Master Warning Active (FMS Page)",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$sim/cockpit2/annunciators/master_caution$}",
+          "type": "int",
+          "name": "E195 Master Caution Active (FMS Page)",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/cdu1_rocker$}",
+          "type": "int",
+          "name": "E195 Cdu1 Rocker",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip1$}",
+          "type": "int",
+          "name": "E195 IP1",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip2$}",
+          "type": "int",
+          "name": "E195 IP2",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip3$}",
+          "type": "int",
+          "name": "E195 IP3",
+          "dataref-rounding": 0
+        },
+        {
+          "formula": "{$TP/E195/ip4$}",
+          "type": "int",
+          "name": "E195 IP4",
+          "dataref-rounding": 0
+        }
+      ]
+    }
+  ],
+  "long-press-commands": []
+}

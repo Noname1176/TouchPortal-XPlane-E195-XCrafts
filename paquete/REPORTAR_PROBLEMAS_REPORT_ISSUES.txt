@@ -1,0 +1,499 @@
+﻿==========================================================
+E-195 X-CRAFTS – Touch Portal / X-Plane 12
+Avisar d'un problema o proposar una millora
+Avisar de un problema o proponer una mejora
+Report an issue or suggest an improvement
+
+Idiomas / Languages / Langues / Sprachen / Lingue / Idiomes:
+  [CA] Català   [ES] Español   [EN] English   [FR] Français
+  [DE] Deutsch   [IT] Italiano  [PT] Português (Portugal / Brasil)
+==========================================================
+
+Envia-ho a / Envíalo a / Send it to: err117684@gmail.com
+
+==========================================================
+[CA] ABANS D'ESCRIURE, COMPROVA AIXÒ
+==========================================================
+Molts problemes es resolen així:
+- Touch Portal és la versió PRO (la gratuïta no admet plugins).
+- Has engegat primer X-Plane amb l'E-195 d'X-Crafts carregat i
+  després Touch Portal.
+- Has tancat del tot Touch Portal al PC (botó dret a la seva icona
+  al costat del rellotge > Exit) i l'has tornat a obrir.
+- Has tancat del tot l'app de Touch Portal a la tauleta i l'has
+  tornat a obrir.
+- En obrir Touch Portal vas acceptar el plugin amb «Trust Always».
+- Les 6 pàgines són en una carpeta de pàgines que es diu exactament
+  "Xplane E195".
+- A X-Plane, el menú Plugins té XPPython3.
+- A X-Plane 12\Resources\plugins\PythonPlugins hi ha l'script
+  PI_TP_E195.py i no n'hi ha cap d'antic PI_TP_E195_....py.
+- Si Windows va preguntar pel tallafoc, vas permetre X-Plane a les
+  xarxes privades (ho necessiten la MCDU i l'EFB).
+- Mira el capítol "Problemes amb Touch Portal (i com resoldre'ls)"
+  del manual d'ús i "Problemes d'instal·lació" del manual
+  d'instal·lació.
+
+==========================================================
+[CA] PLANTILLA – copia, omple i envia
+==========================================================
+Tipus: [ ] Problema   [ ] Millora / suggeriment
+
+Versió del paquet (primera línia de LLEGEIX-ME_CA.txt): v
+Versió d'X-Plane (per exemple 12.4.3):
+Versió de l'E-195 d'X-Crafts:
+Versió de XPPython3 (menú Plugins > XPPython3 > About):
+Versió de Touch Portal al PC:
+Tauleta (Android / iPad) i versió de l'app Touch Portal:
+Connexió de la tauleta: [ ] WiFi  [ ] USB
+
+Pàgina (Initial & Lights / Autopilot / Electric & Engines /
+Flaps, Autobrake & Speedbrake / MCDU / EFB):
+Botó (nom i Fila · Col, com al manual):
+
+Què vas fer (pas a pas):
+1.
+2.
+3.
+
+Què esperaves que passés:
+
+Què va passar (a la tauleta i a l'avió):
+
+Passa sempre o només de vegades? Des de quan (per exemple, després
+d'actualitzar X-Plane o l'avió)?
+
+Funciona si fas el mateix amb el ratolí a la cabina?
+[ ] Sí  [ ] No  [ ] No ho he provat
+
+Fitxers (si pots, posa'ls en un .zip):
+- Captura de pantalla de la tauleta.
+- Log.txt d'X-Plane: és a la carpeta principal d'X-Plane 12.
+  Agafa'l abans de tornar a obrir X-Plane (en obrir-lo es reescriu).
+- Registre de l'script: %APPDATA%\TouchPortal\E195_unico_log.txt
+- log.txt del plugin: %APPDATA%\TouchPortal\plugins\
+  Plugin-TP-UDP-Xplane-E195-X-Crafts\log.txt
+- Si el problema és en instal·lar: registro_instalacion.txt
+  (al costat d'Instalar_E195.bat).
+
+Si és una MILLORA: explica què t'agradaria, a quina pàgina i per a
+què et serviria.
+
+==========================================================
+[ES] ANTES DE ESCRIBIR, COMPRUEBA ESTO
+==========================================================
+Muchos problemas se resuelven así:
+- Touch Portal es la versión PRO (la gratuita no admite plugins).
+- Has arrancado primero X-Plane con el E-195 de X-Crafts cargado y
+  después Touch Portal.
+- Has cerrado Touch Portal del todo en el PC (botón derecho en su
+  icono junto al reloj > Exit) y lo has vuelto a abrir.
+- Has cerrado del todo la app de Touch Portal en la tablet y la has
+  vuelto a abrir.
+- Al abrir Touch Portal aceptaste el plugin con «Trust Always».
+- Las 6 páginas están en una carpeta de páginas llamada exactamente
+  "Xplane E195".
+- En X-Plane, el menú Plugins tiene XPPython3.
+- En X-Plane 12\Resources\plugins\PythonPlugins está el script
+  PI_TP_E195.py y no hay otros PI_TP_E195_....py antiguos.
+- Si Windows preguntó por el cortafuegos, permitiste X-Plane en las
+  redes privadas (lo necesitan la MCDU y el EFB).
+- Mira el capítulo "Problemas con Touch Portal (y cómo resolverlos)"
+  del manual de uso y "Problemas de instalación" del manual de
+  instalación.
+
+==========================================================
+[ES] PLANTILLA – copia, rellena y envía
+==========================================================
+Tipo: [ ] Problema   [ ] Mejora / sugerencia
+
+Versión del paquete (primera línea de LEEME.txt): v
+Versión de X-Plane (por ejemplo 12.4.3):
+Versión del E-195 de X-Crafts:
+Versión de XPPython3 (menú Plugins > XPPython3 > About):
+Versión de Touch Portal en el PC:
+Tablet (Android / iPad) y versión de la app Touch Portal:
+Conexión de la tablet: [ ] WiFi  [ ] USB
+
+Página (Initial & Lights / Autopilot / Electric & Engines /
+Flaps, Autobrake & Speedbrake / MCDU / EFB):
+Botón (nombre y Fila · Col, como en el manual):
+
+Qué hiciste (paso a paso):
+1.
+2.
+3.
+
+Qué esperabas que pasara:
+
+Qué pasó (en la tablet y en el avión):
+
+¿Pasa siempre o solo a veces? ¿Desde cuándo (por ejemplo, tras
+actualizar X-Plane o el avión)?
+
+¿Funciona bien si haces lo mismo con el ratón en la cabina?
+[ ] Sí  [ ] No  [ ] No lo he probado
+
+Archivos (si puedes, mételos en un .zip):
+- Captura de pantalla de la tablet.
+- Log.txt de X-Plane: está en la carpeta principal de X-Plane 12.
+  Cógelo antes de volver a abrir X-Plane (al abrirlo se reescribe).
+- Registro del script: %APPDATA%\TouchPortal\E195_unico_log.txt
+- log.txt del plugin: %APPDATA%\TouchPortal\plugins\
+  Plugin-TP-UDP-Xplane-E195-X-Crafts\log.txt
+- Si el problema es al instalar: registro_instalacion.txt (está
+  junto a Instalar_E195.bat).
+
+Si es una MEJORA: explica qué te gustaría, en qué página y para qué
+te serviría.
+
+==========================================================
+[EN] BEFORE WRITING, PLEASE CHECK
+==========================================================
+Many issues are solved like this:
+- Touch Portal is the PRO version (the free version does not allow
+  plugins).
+- You started X-Plane first, with the X-Crafts E-195 loaded, and then
+  Touch Portal.
+- You fully closed Touch Portal on the PC (right-click its icon next
+  to the clock > Exit) and opened it again.
+- You fully closed the Touch Portal app on the tablet and opened it
+  again.
+- When Touch Portal opened, you accepted the plugin with «Trust Always».
+- The 6 pages are inside a page folder named exactly "Xplane E195".
+- In X-Plane, the Plugins menu includes XPPython3.
+- In X-Plane 12\Resources\plugins\PythonPlugins there is the script
+  PI_TP_E195.py and no other old PI_TP_E195_....py files.
+- If Windows asked about the firewall, you allowed X-Plane on private
+  networks (the MCDU and the EFB need it).
+- Read the "Touch Portal problems (and how to solve them)" chapter of
+  the user manual and "Installation problems" in the installation
+  manual.
+
+==========================================================
+[EN] TEMPLATE – copy, fill in and send
+==========================================================
+Type: [ ] Issue   [ ] Improvement / suggestion
+
+Package version (first line of README_EN.txt): v
+X-Plane version (for example 12.4.3):
+X-Crafts E-195 version:
+XPPython3 version (Plugins menu > XPPython3 > About):
+Touch Portal version on the PC:
+Tablet (Android / iPad) and Touch Portal app version:
+Tablet connection: [ ] WiFi  [ ] USB
+
+Page (Initial & Lights / Autopilot / Electric & Engines /
+Flaps, Autobrake & Speedbrake / MCDU / EFB):
+Button (name and Row · Col, as in the manual):
+
+What you did (step by step):
+1.
+2.
+3.
+
+What you expected to happen:
+
+What happened (on the tablet and in the aircraft):
+
+Does it always happen or only sometimes? Since when (for example,
+after an X-Plane or aircraft update)?
+
+Does it work if you do the same with the mouse in the cockpit?
+[ ] Yes  [ ] No  [ ] Not tried
+
+Files (if possible, put them in a .zip):
+- Screenshot of the tablet.
+- X-Plane Log.txt: it is in the main X-Plane 12 folder.
+  Take it before starting X-Plane again (it is overwritten on start).
+- Script log: %APPDATA%\TouchPortal\E195_unico_log.txt
+- Plugin log.txt: %APPDATA%\TouchPortal\plugins\
+  Plugin-TP-UDP-Xplane-E195-X-Crafts\log.txt
+- If the problem happens when installing: registro_instalacion.txt
+  (next to Instalar_E195.bat).
+
+For an IMPROVEMENT: explain what you would like, on which page and
+what it would be useful for.
+
+==========================================================
+[FR] AVANT D'ÉCRIRE, VÉRIFIEZ CECI
+==========================================================
+Beaucoup de problèmes se résolvent ainsi :
+- Touch Portal est la version PRO (la version gratuite n'accepte pas
+  les plugins).
+- Vous avez d'abord lancé X-Plane avec l'E-195 de X-Crafts chargé,
+  puis Touch Portal.
+- Vous avez fermé complètement Touch Portal sur le PC (clic droit sur
+  son icône près de l'horloge > Exit) et vous l'avez rouvert.
+- Vous avez fermé complètement l'app Touch Portal sur la tablette et
+  vous l'avez rouverte.
+- À l'ouverture de Touch Portal, vous avez accepté le plugin avec
+  «Trust Always».
+- Les 6 pages sont dans un dossier de pages nommé exactement
+  "Xplane E195".
+- Dans X-Plane, le menu Plugins contient XPPython3.
+- Dans X-Plane 12\Resources\plugins\PythonPlugins se trouve le script
+  PI_TP_E195.py et aucun ancien fichier PI_TP_E195_....py.
+- Si Windows a posé une question sur le pare-feu, vous avez autorisé
+  X-Plane sur les réseaux privés (la MCDU et l'EFB en ont besoin).
+- Lisez le chapitre "Problèmes avec Touch Portal (et comment les
+  résoudre)" du manuel d'utilisation et "Problèmes d'installation" du
+  manuel d'installation.
+
+==========================================================
+[FR] MODÈLE – copiez, remplissez et envoyez
+==========================================================
+Type : [ ] Problème   [ ] Amélioration / suggestion
+
+Version du paquet (première ligne de LISEZMOI_FR.txt) : v
+Version de X-Plane (par exemple 12.4.3) :
+Version de l'E-195 de X-Crafts :
+Version de XPPython3 (menu Plugins > XPPython3 > About) :
+Version de Touch Portal sur le PC :
+Tablette (Android / iPad) et version de l'app Touch Portal :
+Connexion de la tablette : [ ] WiFi  [ ] USB
+
+Page (Initial & Lights / Autopilot / Electric & Engines /
+Flaps, Autobrake & Speedbrake / MCDU / EFB) :
+Bouton (nom et Ligne · Col, comme dans le manuel) :
+
+Ce que vous avez fait (étape par étape) :
+1.
+2.
+3.
+
+Ce que vous attendiez :
+
+Ce qui s'est passé (sur la tablette et dans l'avion) :
+
+Cela arrive-t-il toujours ou seulement parfois ? Depuis quand (par
+exemple, après une mise à jour de X-Plane ou de l'avion) ?
+
+Cela fonctionne-t-il si vous faites la même chose à la souris dans
+le cockpit ?
+[ ] Oui  [ ] Non  [ ] Pas essayé
+
+Fichiers (si possible, mettez-les dans un .zip) :
+- Capture d'écran de la tablette.
+- Log.txt de X-Plane : il est dans le dossier principal de X-Plane 12.
+  Prenez-le avant de relancer X-Plane (il est réécrit au démarrage).
+- Journal du script : %APPDATA%\TouchPortal\E195_unico_log.txt
+- log.txt du plugin : %APPDATA%\TouchPortal\plugins\
+  Plugin-TP-UDP-Xplane-E195-X-Crafts\log.txt
+- Si le problème survient à l'installation : registro_instalacion.txt
+  (à côté de Instalar_E195.bat).
+
+Pour une AMÉLIORATION : expliquez ce que vous aimeriez, sur quelle
+page et à quoi cela vous servirait.
+
+==========================================================
+[DE] BITTE VOR DEM SCHREIBEN PRÜFEN
+==========================================================
+Viele Probleme lassen sich so lösen:
+- Touch Portal ist die PRO-Version (die kostenlose Version erlaubt
+  keine Plugins).
+- Sie haben zuerst X-Plane mit geladener X-Crafts E-195 gestartet
+  und danach Touch Portal.
+- Sie haben Touch Portal auf dem PC vollständig beendet (Rechtsklick
+  auf das Symbol neben der Uhr > Exit) und wieder geöffnet.
+- Sie haben die Touch-Portal-App auf dem Tablet vollständig beendet
+  und wieder geöffnet.
+- Beim Öffnen von Touch Portal haben Sie das Plugin mit
+  »Trust Always« zugelassen.
+- Die 6 Seiten liegen in einem Seitenordner, der genau "Xplane E195"
+  heißt.
+- In X-Plane enthält das Menü Plugins den Eintrag XPPython3.
+- In X-Plane 12\Resources\plugins\PythonPlugins liegt das Skript
+  PI_TP_E195.py und keine alten PI_TP_E195_....py-Dateien.
+- Wenn Windows nach der Firewall gefragt hat, haben Sie X-Plane für
+  private Netzwerke zugelassen (MCDU und EFB brauchen das).
+- Lesen Sie das Kapitel "Probleme mit Touch Portal (und ihre Lösung)"
+  im Benutzerhandbuch und "Probleme bei der Installation" im
+  Installationshandbuch.
+
+==========================================================
+[DE] VORLAGE – kopieren, ausfüllen und senden
+==========================================================
+Art: [ ] Problem   [ ] Verbesserung / Vorschlag
+
+Paketversion (erste Zeile von LIESMICH_DE.txt): v
+X-Plane-Version (zum Beispiel 12.4.3):
+Version der X-Crafts E-195:
+XPPython3-Version (Menü Plugins > XPPython3 > About):
+Touch-Portal-Version auf dem PC:
+Tablet (Android / iPad) und Version der Touch-Portal-App:
+Verbindung des Tablets: [ ] WLAN  [ ] USB
+
+Seite (Initial & Lights / Autopilot / Electric & Engines /
+Flaps, Autobrake & Speedbrake / MCDU / EFB):
+Taste (Name und Zeile · Spalte, wie im Handbuch):
+
+Was Sie getan haben (Schritt für Schritt):
+1.
+2.
+3.
+
+Was Sie erwartet haben:
+
+Was passiert ist (auf dem Tablet und im Flugzeug):
+
+Passiert es immer oder nur manchmal? Seit wann (zum Beispiel nach
+einem Update von X-Plane oder des Flugzeugs)?
+
+Funktioniert es, wenn Sie dasselbe mit der Maus im Cockpit machen?
+[ ] Ja  [ ] Nein  [ ] Nicht probiert
+
+Dateien (wenn möglich in einer .zip-Datei):
+- Bildschirmfoto des Tablets.
+- Log.txt von X-Plane: im Hauptordner von X-Plane 12.
+  Nehmen Sie sie, bevor Sie X-Plane neu starten (sie wird beim Start
+  überschrieben).
+- Protokoll des Skripts: %APPDATA%\TouchPortal\E195_unico_log.txt
+- log.txt des Plugins: %APPDATA%\TouchPortal\plugins\
+  Plugin-TP-UDP-Xplane-E195-X-Crafts\log.txt
+- Wenn das Problem bei der Installation auftritt:
+  registro_instalacion.txt (neben Instalar_E195.bat).
+
+Bei einer VERBESSERUNG: erklären Sie, was Sie sich wünschen, auf
+welcher Seite und wozu es Ihnen dienen würde.
+
+==========================================================
+[IT] PRIMA DI SCRIVERE, CONTROLLA QUESTO
+==========================================================
+Molti problemi si risolvono così:
+- Touch Portal è la versione PRO (quella gratuita non accetta
+  plugin).
+- Hai avviato prima X-Plane con l'E-195 di X-Crafts caricato e poi
+  Touch Portal.
+- Hai chiuso del tutto Touch Portal sul PC (tasto destro sulla sua
+  icona vicino all'orologio > Exit) e l'hai riaperto.
+- Hai chiuso del tutto l'app Touch Portal sul tablet e l'hai
+  riaperta.
+- All'apertura di Touch Portal hai accettato il plugin con
+  «Trust Always».
+- Le 6 pagine sono in una cartella di pagine che si chiama
+  esattamente "Xplane E195".
+- In X-Plane, il menu Plugins contiene XPPython3.
+- In X-Plane 12\Resources\plugins\PythonPlugins c'è lo script
+  PI_TP_E195.py e non ci sono vecchi file PI_TP_E195_....py.
+- Se Windows ha chiesto del firewall, hai permesso X-Plane sulle reti
+  private (serve alla MCDU e all'EFB).
+- Leggi il capitolo "Problemi con Touch Portal (e come risolverli)"
+  del manuale d'uso e "Problemi di installazione" del manuale di
+  installazione.
+
+==========================================================
+[IT] MODELLO – copia, compila e invia
+==========================================================
+Tipo: [ ] Problema   [ ] Miglioramento / suggerimento
+
+Versione del pacchetto (prima riga di LEGGIMI_IT.txt): v
+Versione di X-Plane (per esempio 12.4.3):
+Versione dell'E-195 di X-Crafts:
+Versione di XPPython3 (menu Plugins > XPPython3 > About):
+Versione di Touch Portal sul PC:
+Tablet (Android / iPad) e versione dell'app Touch Portal:
+Collegamento del tablet: [ ] WiFi  [ ] USB
+
+Pagina (Initial & Lights / Autopilot / Electric & Engines /
+Flaps, Autobrake & Speedbrake / MCDU / EFB):
+Pulsante (nome e Riga · Col, come nel manuale):
+
+Cosa hai fatto (passo per passo):
+1.
+2.
+3.
+
+Cosa ti aspettavi:
+
+Cosa è successo (sul tablet e sull'aereo):
+
+Succede sempre o solo a volte? Da quando (per esempio, dopo un
+aggiornamento di X-Plane o dell'aereo)?
+
+Funziona se fai la stessa cosa con il mouse nel cockpit?
+[ ] Sì  [ ] No  [ ] Non provato
+
+File (se puoi, mettili in un .zip):
+- Schermata del tablet.
+- Log.txt di X-Plane: è nella cartella principale di X-Plane 12.
+  Prendilo prima di riaprire X-Plane (all'avvio viene riscritto).
+- Registro dello script: %APPDATA%\TouchPortal\E195_unico_log.txt
+- log.txt del plugin: %APPDATA%\TouchPortal\plugins\
+  Plugin-TP-UDP-Xplane-E195-X-Crafts\log.txt
+- Se il problema è durante l'installazione: registro_instalacion.txt
+  (accanto a Instalar_E195.bat).
+
+Per un MIGLIORAMENTO: spiega cosa ti piacerebbe, in quale pagina e a
+cosa ti servirebbe.
+
+==========================================================
+[PT] ANTES DE ESCREVER, VERIFIQUE ISTO
+==========================================================
+Muitos problemas resolvem-se assim:
+- O Touch Portal é a versão PRO (a gratuita não aceita plugins).
+- Arrancou primeiro o X-Plane com o E-195 da X-Crafts carregado e
+  depois o Touch Portal.
+- Fechou completamente o Touch Portal no PC (botão direito no ícone
+  junto ao relógio > Exit) e voltou a abri-lo.
+- Fechou completamente a app Touch Portal no tablet e voltou a
+  abri-la.
+- Ao abrir o Touch Portal aceitou o plugin com «Trust Always».
+- As 6 páginas estão numa pasta de páginas chamada exatamente
+  "Xplane E195".
+- No X-Plane, o menu Plugins tem o XPPython3.
+- Em X-Plane 12\Resources\plugins\PythonPlugins está o script
+  PI_TP_E195.py e não há ficheiros (arquivos) antigos PI_TP_E195_....py.
+- Se o Windows perguntou pela firewall, permitiu o X-Plane nas redes
+  privadas (a MCDU e o EFB precisam disso).
+- Leia o capítulo "Problemas com o Touch Portal (e como resolvê-los)"
+  do manual de utilização e "Problemas de instalação" do manual de
+  instalação.
+
+==========================================================
+[PT] MODELO – copie, preencha e envie
+==========================================================
+Tipo: [ ] Problema   [ ] Melhoria / sugestão
+
+Versão do pacote (primeira linha de LEIA-ME_PT-PT.txt ou
+LEIA-ME_PT-BR.txt): v
+Versão do X-Plane (por exemplo 12.4.3):
+Versão do E-195 da X-Crafts:
+Versão do XPPython3 (menu Plugins > XPPython3 > About):
+Versão do Touch Portal no PC:
+Tablet (Android / iPad) e versão da app Touch Portal:
+Ligação (conexão) do tablet: [ ] WiFi  [ ] USB
+
+Página (Initial & Lights / Autopilot / Electric & Engines /
+Flaps, Autobrake & Speedbrake / MCDU / EFB):
+Botão (nome e Linha · Col, como no manual):
+
+O que fez (passo a passo):
+1.
+2.
+3.
+
+O que esperava que acontecesse:
+
+O que aconteceu (no tablet e no avião):
+
+Acontece sempre ou só às vezes? Desde quando (por exemplo, depois de
+atualizar o X-Plane ou o avião)?
+
+Funciona se fizer o mesmo com o rato (mouse) no cockpit?
+[ ] Sim  [ ] Não  [ ] Não experimentei
+
+Ficheiros / arquivos (se puder, coloque-os num .zip):
+- Captura de ecrã (tela) do tablet.
+- Log.txt do X-Plane: está na pasta principal do X-Plane 12.
+  Copie-o antes de voltar a abrir o X-Plane (é reescrito ao arrancar).
+- Registo do script: %APPDATA%\TouchPortal\E195_unico_log.txt
+- log.txt do plugin: %APPDATA%\TouchPortal\plugins\
+  Plugin-TP-UDP-Xplane-E195-X-Crafts\log.txt
+- Se o problema for na instalação: registro_instalacion.txt
+  (junto a Instalar_E195.bat).
+
+Se for uma MELHORIA: explique o que gostaria, em que página e para
+que lhe serviria.
+
+==========================================================

@@ -1,0 +1,131 @@
+{
+  "sdk": 6,
+  "version": 314,
+  "name": "Plugin-TP-UDP-Xplane-E195-X-Crafts",
+  "id": "tp.plugin.xplaneudpe195xcrafts",
+  "configuration": {
+    "colorDark": "#25274c",
+    "colorLight": "#707ab5"
+  },
+  "plugin_start_cmd": "sh %TP_PLUGIN_FOLDER%Plugin-TP-UDP-Xplane-E195-X-Crafts/start.sh Plugin-TP-UDP-Xplane-E195-X-Crafts @plugin_config.txt",
+  "plugin_start_cmd_windows": "%TP_PLUGIN_FOLDER%Plugin-TP-UDP-Xplane-E195-X-Crafts\\Plugin-TP-UDP-Xplane-E195-X-Crafts.exe @plugin_config.txt",
+  "plugin_start_cmd_linux": "sh %TP_PLUGIN_FOLDER%Plugin-TP-UDP-Xplane-E195-X-Crafts/start.sh Plugin-TP-UDP-Xplane-E195-X-Crafts @plugin_config.txt",
+  "plugin_start_cmd_mac": "sh %TP_PLUGIN_FOLDER%Plugin-TP-UDP-Xplane-E195-X-Crafts/start.sh Plugin-TP-UDP-Xplane-E195-X-Crafts @plugin_config.txt",
+  "categories": [
+    {
+      "id": "tp.plugin.xplaneudpe195xcrafts.main",
+      "name": "X-Plane UDP E195 X-Crafts",
+      "imagepath": "%TP_PLUGIN_FOLDER%Plugin-TP-UDP-Xplane-E195-X-Crafts/tpxpudpplugin.png",
+      "actions": [
+        {
+          "id": "tp.plugin.xplaneudpe195xcrafts.act.ExecuteCommand",
+          "name": "Execute X-Plane command",
+          "prefix": "X-Plane UDP E195 X-Crafts",
+          "type": "communicate",
+          "format": "Execute {$tp.plugin.xplaneudpe195xcrafts.act.XPlaneCommand.data.command$}",
+          "tryInline": true,
+          "data": [
+            {
+              "id": "tp.plugin.xplaneudpe195xcrafts.act.XPlaneCommand.data.command",
+              "type": "text",
+              "label": "Command",
+              "default": ""
+            }
+          ]
+        },
+        {
+          "id": "tp.plugin.xplaneudpe195xcrafts.act.ExecuteLongPressCommand",
+          "name": "Execute X-Plane long press command",
+          "prefix": "X-Plane UDP E195 X-Crafts",
+          "type": "communicate",
+          "format": "Execute while pressed {$tp.plugin.xplaneudpe195xcrafts.act.XPlaneLongPressCommand.data.command$}",
+          "tryInline": true,
+          "hasHoldFunctionality": true,
+          "data": [
+            {
+              "id": "tp.plugin.xplaneudpe195xcrafts.act.XPlaneLongPressCommand.data.command",
+              "type": "text",
+              "label": "Command",
+              "default": ""
+            }
+          ]
+        },
+        {
+          "id": "tp.plugin.xplaneudpe195xcrafts.act.SetDataref",
+          "name": "Set X-Plane dataref to a value",
+          "prefix": "X-Plane UDP E195 X-Crafts",
+          "type": "communicate",
+          "format": "Set {$tp.plugin.xplaneudpe195xcrafts.act.SetDataref.data.dataref$} to {$tp.plugin.xplaneudpe195xcrafts.act.SetDataref.data.datarefvalue$}",
+          "tryInline": true,
+          "data": [
+            {
+              "id": "tp.plugin.xplaneudpe195xcrafts.act.SetDataref.data.dataref",
+              "type": "text",
+              "label": "Dataref",
+              "default": ""
+            },
+            {
+              "id": "tp.plugin.xplaneudpe195xcrafts.act.SetDataref.data.datarefvalue",
+              "type": "text",
+              "label": "Dataref Value",
+              "default": ""
+            }
+          ]
+        },
+        {
+          "id": "tp.plugin.xplaneudpe195xcrafts.act.LeavingPage",
+          "name": "Leaving page",
+          "prefix": "X-Plane UDP E195 X-Crafts",
+          "type": "communicate",
+          "format": "Leaving page {$tp.plugin.xplaneudpe195xcrafts.act.LeavingPage.data.pagePath$}",
+          "tryInline": true,
+          "hasHoldFunctionality": true,
+          "data": [
+            {
+              "id": "tp.plugin.xplaneudpe195xcrafts.act.LeavingPage.data.pagePath",
+              "type": "text",
+              "label": "Page path",
+              "default": ""
+            }
+          ]
+        }
+      ],
+      "states": [
+        {
+          "id": "tp.plugin.xplaneudpe195xcrafts.state.XPlaneConnected",
+          "type": "text",
+          "desc": "X-Plane running",
+          "default": "0"
+        },
+        {
+          "id": "tp.plugin.xplaneudpe195xcrafts.state.ConnectionMonitoringRunning",
+          "type": "text",
+          "desc": "Connection Monitor running",
+          "default": "0"
+        },
+        {
+          "id": "tp.plugin.xplaneudpe195xcrafts.state.MonitoringRunning",
+          "type": "text",
+          "desc": "Dataref Monitor running",
+          "default": "0"
+        },
+        {
+          "id": "tp.plugin.xplaneudpe195xcrafts.state.ReturnPage",
+          "type": "text",
+          "desc": "E195 page to return to after reconnect",
+          "default": ""
+        }
+      ],
+      "events": [],
+      "connectors": []
+    }
+  ],
+  "settings": [
+    {
+      "name": "Dynamic States File",
+      "type": "text",
+      "default": "states.json",
+      "readOnly": true
+    }
+  ]
+}
