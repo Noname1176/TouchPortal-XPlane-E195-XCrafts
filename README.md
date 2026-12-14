@@ -34,7 +34,7 @@ The full user and installation manuals are inside the zip (folder `Manuales`) in
 
 - Everything except the compiled plugin (`.exe`) is plain text or images, and all of it is in this repository: the installer scripts (`.bat`, `.ps1`), the X-Plane script, the pages and the icons.
 - The `.exe` is built from the source in [`plugin-src`](plugin-src) with PyInstaller (see `plugin-src/COMPILAR_E195.txt`).
-- Each release lists the SHA-256 of the zip and a VirusTotal report. To check your download, open PowerShell in the folder and run:
+- Each release lists the SHA-256 of the zip. To check your download, open PowerShell in the folder and run:
   `Get-FileHash .\Plugin_TP_E_195_XCrafts_v1.8.zip -Algorithm SHA256`
 - The `.exe` is not code-signed, so Windows SmartScreen may warn you the first time.
 
@@ -88,7 +88,7 @@ Los manuales completos de uso e instalación están dentro del zip (carpeta `Man
 
 - Todo, salvo el plugin compilado (`.exe`), es texto o imágenes, y está en este repositorio: los scripts del instalador (`.bat`, `.ps1`), el script de X-Plane, las páginas y los iconos.
 - El `.exe` se compila con PyInstaller a partir del código de [`plugin-src`](plugin-src) (mira `plugin-src/COMPILAR_E195.txt`).
-- Cada versión publica el SHA-256 del zip y un informe de VirusTotal. Para comprobar tu descarga, abre PowerShell en la carpeta y ejecuta:
+- Cada versión publica el SHA-256 del zip. Para comprobar tu descarga, abre PowerShell en la carpeta y ejecuta:
   `Get-FileHash .\Plugin_TP_E_195_XCrafts_v1.8.zip -Algorithm SHA256`
 - El `.exe` no está firmado, así que Windows SmartScreen puede avisarte la primera vez.
 
