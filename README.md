@@ -4,6 +4,12 @@
 
 Free, unofficial Touch Portal console for the X-Crafts E-195 in X-Plane 12: six touch pages (Initial & Lights, Autopilot, Electric & Engines, Flaps Autobrake Speedbrake, MCDU and EFB) on an Android tablet, so you can fly the aircraft without the mouse.
 
+| Autopilot | MCDU |
+|---|---|
+| ![Autopilot page](docs/capturas/PAGINA_autopilot.png) | ![MCDU page](docs/capturas/PAGINA_mcdu.png) |
+| **Initial & Lights** | **Electric & Engines** |
+| ![Initial & Lights page](docs/capturas/PAGINA_initial.png) | ![Electric & Engines page](docs/capturas/PAGINA_electric.png) |
+
 ---
 
 ## English
